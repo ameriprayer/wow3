@@ -6,7 +6,7 @@
 
 <style>
 :root{
-  --body-font-size: 22px; /* 🔧 CHANGE THIS NUMBER ANYTIME */
+  --body-font-size: 30px; /* 🔧 CHANGE THIS NUMBER ANYTIME */
 }
 
 body{
